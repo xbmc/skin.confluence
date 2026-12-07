@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2024-04-12 17:30+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-07 18:01+0000\n"
+"Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-confluence/ca_es/>\n"
 "Language: ca_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4.3\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Confluence skin by Jezz_X."
@@ -51,7 +51,7 @@ msgstr "Oculta la informació"
 
 msgctxt "#31006"
 msgid "Automatically close video OSD"
-msgstr ""
+msgstr "Tanca automàticament l'OSD del vídeo"
 
 msgctxt "#31007"
 msgid "Video process information"
@@ -59,7 +59,7 @@ msgstr "Informació del procés del vídeo"
 
 msgctxt "#31008"
 msgid "Video OSD autoclose time (seconds)"
-msgstr ""
+msgstr "Temps de tancament automàtic de l'OSD del vídeo (segons)"
 
 msgctxt "#31009"
 msgid "Total duration"
@@ -99,19 +99,19 @@ msgstr "No disponible"
 
 msgctxt "#31018"
 msgid "Set default startup item"
-msgstr ""
+msgstr "Estableix l'element d'inici predeterminat"
 
 msgctxt "#31019"
 msgid "Press 'Up' to set this item as default"
-msgstr ""
+msgstr "Premeu «Amunt» per establir aquest element com a predeterminat"
 
 msgctxt "#31020"
 msgid "Game saves"
-msgstr ""
+msgstr "Partides desades"
 
 msgctxt "#31021"
 msgid "Movie title format"
-msgstr ""
+msgstr "Format del títol de les pel·lícules"
 
 # empty strings from id 31018 to 31021
 msgctxt "#31022"
@@ -144,7 +144,7 @@ msgstr "Embolcall del cartell"
 
 msgctxt "#31030"
 msgid "No changes"
-msgstr ""
+msgstr "Sense canvis"
 
 msgctxt "#31031"
 msgid "Pic thumbs"
@@ -156,23 +156,23 @@ msgstr "Tapa d'imatge"
 
 msgctxt "#31034"
 msgid "Original title (Localised title)"
-msgstr ""
+msgstr "Títol original (títol traduït)"
 
 msgctxt "#31035"
 msgid "Localised title (Original title)"
-msgstr ""
+msgstr "Títol traduït (títol original)"
 
 msgctxt "#31036"
 msgid "Just Original title"
-msgstr ""
+msgstr "Només el títol original"
 
 msgctxt "#31037"
 msgid "Select + X"
-msgstr ""
+msgstr "Select + X"
 
 msgctxt "#31038"
 msgid "Select + Start"
-msgstr ""
+msgstr "Select + Start"
 
 msgctxt "#31040"
 msgid "Now playing"
@@ -180,7 +180,7 @@ msgstr "En reproducció"
 
 msgctxt "#31041"
 msgid "Select + Right Stick"
-msgstr ""
+msgstr "Select + palanca dreta"
 
 msgctxt "#31042"
 msgid "PLAYING"
@@ -216,15 +216,15 @@ msgstr "Ordena: Descendent"
 
 msgctxt "#31052"
 msgid "Subtitles streams"
-msgstr ""
+msgstr "Pistes de subtítols"
 
 msgctxt "#31053"
 msgid "Audio streams"
-msgstr ""
+msgstr "Pistes d'àudio"
 
 msgctxt "#31054"
 msgid "Video streams"
-msgstr ""
+msgstr "Transmissions de vídeo"
 
 msgctxt "#31055"
 msgid "Open playlist"
@@ -264,7 +264,7 @@ msgstr "Altres opcions"
 
 msgctxt "#31107"
 msgid "Hide flagging read from video filenames [COLOR=grey3](e.g. Blu-ray, WEB-DL)[/COLOR]"
-msgstr ""
+msgstr "Oculta les etiquetes extretes dels noms dels fitxers de vídeo [COLOR=grey3](p. ex. Blu-ray, WEB-DL)[/COLOR]"
 
 msgctxt "#31108"
 msgid "Hide main menu buttons"
@@ -284,7 +284,7 @@ msgstr "Ruta principal de dels fons:"
 
 msgctxt "#31114"
 msgid "Show weather information widgets"
-msgstr ""
+msgstr "Mostra els ginys d'informació meteorològica"
 
 msgctxt "#31115"
 msgid "Main button playlists"
@@ -364,15 +364,15 @@ msgstr "ruta de la llista de reproducció"
 
 msgctxt "#31146"
 msgid "Hide home screen buttons"
-msgstr ""
+msgstr "Oculta els botons de la pantalla d'inici"
 
 msgctxt "#31147"
 msgid "Hide - Favourites"
-msgstr ""
+msgstr "Oculta - Preferits"
 
 msgctxt "#31148"
 msgid "Hide - Search"
-msgstr ""
+msgstr "Oculta - Cerca"
 
 msgctxt "#31203"
 msgid "Choose your song"
@@ -408,7 +408,7 @@ msgstr "Memòria utilitzada:"
 
 msgctxt "#31310"
 msgid "PVR"
-msgstr ""
+msgstr "PVR"
 
 msgctxt "#31319"
 msgid "Selected profile"
@@ -444,39 +444,39 @@ msgstr "Detalls de l'àlbum"
 
 msgctxt "#31332"
 msgid "Signal details"
-msgstr ""
+msgstr "Detalls del senyal"
 
 msgctxt "#31334"
 msgid "Audio information"
-msgstr ""
+msgstr "Informació de l'àudio"
 
 msgctxt "#31336"
 msgid "Video bitrate"
-msgstr ""
+msgstr "Taxa de bits del vídeo"
 
 msgctxt "#31337"
 msgid "Audio bitrate"
-msgstr ""
+msgstr "Taxa de bits de l'àudio"
 
 msgctxt "#31341"
 msgid "Pixel format"
-msgstr ""
+msgstr "Format de píxel"
 
 msgctxt "#31342"
 msgid "Player cache"
-msgstr ""
+msgstr "Memòria cau del reproductor"
 
 msgctxt "#31343"
 msgid "Screen resolution"
-msgstr ""
+msgstr "Resolució de pantalla"
 
 msgctxt "#31344"
 msgid "Screen rendering speed"
-msgstr ""
+msgstr "Velocitat de renderització de la pantalla"
 
 msgctxt "#31345"
 msgid "System temperature"
-msgstr ""
+msgstr "Temperatura del sistema"
 
 msgctxt "#31351"
 msgid "Pause"
