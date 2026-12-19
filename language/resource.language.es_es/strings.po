@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-04-04 10:13+0000\n"
+"PO-Revision-Date: 2026-12-19 11:28+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-confluence/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Confluence skin by Jezz_X."
@@ -103,7 +103,7 @@ msgstr "Establecer elemento de inicio por defecto"
 
 msgctxt "#31019"
 msgid "Press 'Up' to set this item as default"
-msgstr "Pulse \"Arriba\" para establecer esta opción como predeterminada"
+msgstr "Pulsar 'Arriba' para establecer este elemento como por defecto"
 
 msgctxt "#31020"
 msgid "Game saves"
@@ -288,7 +288,7 @@ msgstr "Mostrar widgets de información meteorológica"
 
 msgctxt "#31115"
 msgid "Main button playlists"
-msgstr "Botón de Lista principal"
+msgstr "Botón de lista principal"
 
 msgctxt "#31116"
 msgid "Show recently added albums"
@@ -301,7 +301,7 @@ msgstr "Mostrar vídeos añadidos recientemente"
 #. In main language strings its used as submenu
 msgctxt "#31118"
 msgid "Home page \"Add-ons\" submenu"
-msgstr "Submenú \"Add-ons\" de la página de inicio"
+msgstr "Submenú \"Addons\" de la página de inicio"
 
 msgctxt "#31119"
 msgid "Hide background fanart"
@@ -319,11 +319,11 @@ msgstr "Ocultar EPG si RDS está presente en la ventana del canal"
 
 msgctxt "#31124"
 msgid "Show background \"Now playing\" video"
-msgstr "Mostrar vídeo en reproducción como fondo"
+msgstr "Mostrar vídeo \"En reproducción\" como fondo"
 
 msgctxt "#31125"
 msgid "Show background \"Now playing\" visualisation"
-msgstr "Mostrar como fondo visualización en reproducción"
+msgstr "Mostrar visualización \"En reproducción\" como fondo"
 
 msgctxt "#31126"
 msgid "Show posters instead of thumbs for musicvideos"
@@ -335,7 +335,7 @@ msgstr "Ocultar fanart en visualizaciones a pantalla completa"
 
 msgctxt "#31132"
 msgid "Lyrics add-on"
-msgstr "Add-on para letras"
+msgstr "Addon para letras"
 
 #. In main language strings its used as submenu
 msgctxt "#31134"
@@ -376,7 +376,7 @@ msgstr "Ocultar - Buscar"
 
 msgctxt "#31203"
 msgid "Choose your song"
-msgstr "Elija su canción"
+msgstr "Elegir canción"
 
 msgctxt "#31205"
 msgid "Lyrics source"
@@ -520,7 +520,7 @@ msgstr "Ayuda para la primera vez..."
 
 msgctxt "#31412"
 msgid "This tab signifies that there is a menu off to the side of this window that contains extra options for this section. To access the menu, navigate to the left with your remote control or keyboard or place your mouse pointer over the tab. [CR][CR]Click \"OK\" to close this dialogue. It will not appear again."
-msgstr "Esta pestaña significa que hay un menú al lado de esta ventana que contiene opciones adicionales para esta sección. Para acceder al menú, navegue hacia la izquierda con su control remoto o teclado o coloque el puntero del mouse sobre la pestaña.[CR][CR]Haga clic en \"OK\" para cerrar este diálogo. No volverá a aparecer."
+msgstr "Esta pestaña indica que hay un menú a un lado de esta ventana con opciones adicionales para esta sección. Para acceder al menú, desplazarse a la izquierda con el mando a distancia o el teclado, o colocar el puntero del ratón sobre la pestaña.[CR][CR]Hacer clic en \"OK\" para cerrar este cuadro de diálogo. No volverá a aparecer."
 
 msgctxt "#31413"
 msgid "Local subtitle available"
@@ -532,7 +532,7 @@ msgstr "Inicio de sesión"
 
 msgctxt "#31421"
 msgid "Select your Kodi user profile[CR]to login and continue"
-msgstr "Selecciona tu perfil de usuario Kodi[CR]para iniciar sesión y continuar"
+msgstr "Seleccionar el perfil de usuario de Kodi[CR]para iniciar sesión y continuar"
 
 msgctxt "#31422"
 msgid "Show or hide the login screen at startup."
@@ -540,7 +540,7 @@ msgstr "Muestra u oculta la pantalla de inicio de sesión al inicio."
 
 msgctxt "#31423"
 msgid "Select the profile that will be used at startup when the login screen is disabled."
-msgstr "Seleccione el perfil que se utilizará al inicio cuando la pantalla de inicio de sesión esté deshabilitada."
+msgstr "Permite seleccionar el perfil que se usa al iniciar cuando la pantalla de inicio de sesión está desactivada."
 
 msgctxt "#31430"
 msgid "[B]PLAYER SETTINGS[/B][CR][CR]Configure actions that can be used during playback · Configure how media content is played"
@@ -548,7 +548,7 @@ msgstr "[B]AJUSTES DE REPRODUCTOR[/B][CR][CR]Configura acciones que se pueden us
 
 msgctxt "#31431"
 msgid "[B]LIBRARY SETTINGS[/B][CR][CR]Configure how the library/file views display media content ·  Configure how library lists/views are navigated · Configure the media database options"
-msgstr "[B]AJUSTES DE BIBLIOTECA[/B][CR][CR]Configura cómo se muestra el contenido en las vistas de archivos o la biblioteca · Configura cómo se navega por las listas o vistas · Configura las opciones de la base de datos de contenido"
+msgstr "[B]AJUSTES DE Colección[/B][CR][CR]Configura cómo se muestra el contenido en las vistas de archivos o la colección · Configura cómo se navega por las listas o vistas · Configura las opciones de la base de datos de contenido"
 
 msgctxt "#31432"
 msgid "[B]PVR SETTINGS[/B][CR][CR]Configure how the channels & guide are managed  · Configure how Live TV and recordings are managed"
@@ -556,7 +556,7 @@ msgstr "[B]AJUSTES DE PVR[/B][CR][CR]Configura la gestión de los canales y la g
 
 msgctxt "#31433"
 msgid "[B]ADD-ONS SETTINGS[/B][CR][CR]Configure your installed add-ons · Browse for and install add-ons from kodi.tv"
-msgstr "[B]AJUSTES DE ADD-ONS[/B][CR][CR]Configura los add-ons instalados · Busca e instala add-ons desde kodi.tv"
+msgstr "[B]AJUSTES DE ADDONS[/B][CR][CR]Configura los Addons instalados · Busca e instala Addons desde kodi.tv"
 
 msgctxt "#31434"
 msgid "[B]SERVICES SETTINGS[/B][CR][CR]Configure & manage media sharing services · Configure web server · Configure & manage the weather service"
@@ -588,7 +588,7 @@ msgstr "Eliminar grupo"
 
 msgctxt "#31506"
 msgid "Available[CR]Groups"
-msgstr "Grupos[CR]disponibles"
+msgstr "Grupos[CR]Disponibles"
 
 msgctxt "#31509"
 msgid "Channel group"
