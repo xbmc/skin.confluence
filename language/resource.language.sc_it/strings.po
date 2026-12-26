@@ -5,725 +5,726 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-26 19:18+0000\n"
+"Last-Translator: asereze <lmelonimamo@yahoo.it>\n"
+"Language-Team: Sardinian (Italy) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-confluence/sc_it/>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: sc_it\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Confluence skin by Jezz_X."
-msgstr ""
+msgstr "Bestimenta Confluence de Jezz_X."
 
 msgctxt "Addon Description"
 msgid "Confluence is a combination of concepts from many popular skins, and attempts to embrace and integrate their good ideas into a skin that should be easy for first time Kodi users to understand and use."
-msgstr ""
+msgstr "Confluence est una cumbinatzione de cuntzetos leados dae medas bestimentas populares e chircat de integrare sas ideas bonas issoro in una bestimenta chi diat dèpere èssere fàtzile de cumprèndere e de impreare pro chie imprea Kodi pro sa prima borta."
 
 msgctxt "#31000"
 msgid "Change your"
-msgstr ""
+msgstr "Càmbia"
 
 msgctxt "#31001"
 msgid "GAMES"
-msgstr ""
+msgstr "GIOGOS"
 
 msgctxt "#31002"
 msgid "[B]GAME SETTINGS[/B][CR][CR]Configure rewind support & options ·  Configure keyboard use and number of keyboard players"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SOS GIOGOS[/B][CR][CR]Cunfigura su suportu e sas optziones de torrada in segus ·  Cunfigura s'impreu de su tecladu e su nùmeru de giogadores cun tecladu"
 
 msgctxt "#31003"
 msgid "Power options"
-msgstr ""
+msgstr "Optziones de istudadura"
 
 msgctxt "#31004"
 msgid "Working..."
-msgstr ""
+msgstr "Traballende..."
 
 msgctxt "#31005"
 msgid "Hide information"
-msgstr ""
+msgstr "Cua sas informatziones"
 
 msgctxt "#31006"
 msgid "Automatically close video OSD"
-msgstr ""
+msgstr "Serra in automàticu s'OSD de su vìdeu"
 
 msgctxt "#31007"
 msgid "Video process information"
-msgstr ""
+msgstr "Informatziones de elaboratzione de su vìdeu"
 
 msgctxt "#31008"
 msgid "Video OSD autoclose time (seconds)"
-msgstr ""
+msgstr "Tempus pro serrare in automàticu s'OSD de su vìdeu (segundos)"
 
 msgctxt "#31009"
 msgid "Total duration"
-msgstr ""
+msgstr "Durada totale"
 
 msgctxt "#31010"
 msgid "Hardware decoding"
-msgstr ""
+msgstr "Decodìfica hardware"
 
 msgctxt "#31011"
 msgid "Inactive"
-msgstr ""
+msgstr "No ativu"
 
 msgctxt "#31012"
 msgid "Decoder"
-msgstr ""
+msgstr "Decodificadore"
 
 msgctxt "#31013"
 msgid "Audio process information"
-msgstr ""
+msgstr "Informatziones de elaboratzione de s'àudio"
 
 msgctxt "#31014"
 msgid "Memory used"
-msgstr ""
+msgstr "Memòria impreada"
 
 msgctxt "#31015"
 msgid "Minute"
-msgstr ""
+msgstr "Minutu"
 
 msgctxt "#31016"
 msgid "Elapsed time"
-msgstr ""
+msgstr "Tempus passadu"
 
 msgctxt "#31017"
 msgid "Unavailable"
-msgstr ""
+msgstr "Non disponìbile"
 
 msgctxt "#31018"
 msgid "Set default startup item"
-msgstr ""
+msgstr "Imposta s'elementu de aviu predefinidu"
 
 msgctxt "#31019"
 msgid "Press 'Up' to set this item as default"
-msgstr ""
+msgstr "Incarca 'A susu' pro impostare custu elementu comente predefinidu"
 
 msgctxt "#31020"
 msgid "Game saves"
-msgstr ""
+msgstr "Partidas sarvadas"
 
 msgctxt "#31021"
 msgid "Movie title format"
-msgstr ""
+msgstr "Formadu de su tìtulu de sos films"
 
 msgctxt "#31022"
 msgid "Play speed"
-msgstr ""
+msgstr "Velotzidade de riprodutzione"
 
 msgctxt "#31023"
 msgid "Playing"
-msgstr ""
+msgstr "In riprodutzione"
 
 msgctxt "#31024"
 msgid "Page"
-msgstr ""
+msgstr "Pàgina"
 
 msgctxt "#31025"
 msgid "Items"
-msgstr ""
+msgstr "Elementos"
 
 msgctxt "#31026"
 msgid "Misc options"
-msgstr ""
+msgstr "Optziones vàrias"
 
 msgctxt "#31027"
 msgid "Location"
-msgstr ""
+msgstr "Positzione"
 
 msgctxt "#31028"
 msgid "Poster wrap"
-msgstr ""
+msgstr "Cartellones a tziclu"
 
 #empty string with id 31029
 msgctxt "#31030"
 msgid "No changes"
-msgstr ""
+msgstr "Perunu càmbiu"
 
 msgctxt "#31031"
 msgid "Pic thumbs"
-msgstr ""
+msgstr "Miniaturas de sas immàgines"
 
 msgctxt "#31032"
 msgid "Image wrap"
-msgstr ""
+msgstr "Immàgines a tziclu"
 
 #empty string with id 31033
 msgctxt "#31034"
 msgid "Original title (Localised title)"
-msgstr ""
+msgstr "Tìtulu originale (Tìtulu traduidu)"
 
 msgctxt "#31035"
 msgid "Localised title (Original title)"
-msgstr ""
+msgstr "Tìtulu traduidu (Tìtulu originale)"
 
 msgctxt "#31036"
 msgid "Just Original title"
-msgstr ""
+msgstr "Petzi su tìtulu originale"
 
 msgctxt "#31037"
 msgid "Select + X"
-msgstr ""
+msgstr "Select + X"
 
 msgctxt "#31038"
 msgid "Select + Start"
-msgstr ""
+msgstr "Select + Start"
 
 #empty string with id 31039
 msgctxt "#31040"
 msgid "Now playing"
-msgstr ""
+msgstr "In riprodutzione como"
 
 msgctxt "#31041"
 msgid "Select + Right Stick"
-msgstr ""
+msgstr "Seletziona + leva de dereta"
 
 msgctxt "#31042"
 msgid "PLAYING"
-msgstr ""
+msgstr "IN RIPRODUTZIONE"
 
 msgctxt "#31043"
 msgid "PAUSED"
-msgstr ""
+msgstr "IN PÀUSA"
 
 msgctxt "#31044"
 msgid "FAST FORWARD"
-msgstr ""
+msgstr "AVANTZAMENTU LESTRU"
 
 msgctxt "#31045"
 msgid "REWIND"
-msgstr ""
+msgstr "TORRADA IN SEGUS"
 
 msgctxt "#31046"
 msgid "SEEKING"
-msgstr ""
+msgstr "ISPOSTAMENTU"
 
 #empty string with id 31047
 msgctxt "#31048"
 msgid "Visualisation presets"
-msgstr ""
+msgstr "Cunfiguratziones predefinidas de sa visualizatzione"
 
 #empty string with id 31049
 msgctxt "#31050"
 msgid "Sort: Ascending"
-msgstr ""
+msgstr "Òrdine: a crèschere"
 
 msgctxt "#31051"
 msgid "Sort: Descending"
-msgstr ""
+msgstr "Òrdine: a calare"
 
 #: /xml/Includes.xml
 msgctxt "#31052"
 msgid "Subtitles streams"
-msgstr ""
+msgstr "Flussos de sutatìtulos"
 
 #: /xml/Includes.xml
 msgctxt "#31053"
 msgid "Audio streams"
-msgstr ""
+msgstr "Flussos de àudio"
 
 #: /xml/Includes.xml
 msgctxt "#31054"
 msgid "Video streams"
-msgstr ""
+msgstr "Flussos de vìdeu"
 
 msgctxt "#31055"
 msgid "Open playlist"
-msgstr ""
+msgstr "Aberi s'iscalita"
 
 msgctxt "#31056"
 msgid "Save playlist"
-msgstr ""
+msgstr "Sarva s'iscalita"
 
 msgctxt "#31057"
 msgid "Close playlist"
-msgstr ""
+msgstr "Serra s'iscalita"
 
 msgctxt "#31058"
 msgid "System music files"
-msgstr ""
+msgstr "Sonos de sistema"
 
 #empty strings from id 31059 to 31060
 msgctxt "#31061"
 msgid "Current selected"
-msgstr ""
+msgstr "Seletzionadu como"
 
 #empty strings from id 31062 to 31100
 msgctxt "#31101"
 msgid "Home screen options"
-msgstr ""
+msgstr "Optziones de sa pàgina printzipale"
 
 #empty string with id 31102
 msgctxt "#31103"
 msgid "Show \"Paused\" in picture slideshow"
-msgstr ""
+msgstr "Ammustra \"In pàusa\" in sa presentatzione de immàgines"
 
 msgctxt "#31104"
 msgid "Play trailers in a window [COLOR=grey3](Video information dialogue only)[/COLOR]"
-msgstr ""
+msgstr "Riprodui sos trailer in una ventana [COLOR=grey3](petzi in sa ventana de informatziones de su vìdeu)[/COLOR]"
 
 #empty string with id 31105
 msgctxt "#31106"
 msgid "Miscellaneous options"
-msgstr ""
+msgstr "Optziones vàrias"
 
 msgctxt "#31107"
 msgid "Hide flagging read from video filenames [COLOR=grey3](e.g. Blu-ray, WEB-DL)[/COLOR]"
-msgstr ""
+msgstr "Cua sos indicadores leados dae sos nùmenes de sos documentos de vìdeu [COLOR=grey3](pro es. Blu-ray, WEB-DL)[/COLOR]"
 
 msgctxt "#31108"
 msgid "Hide main menu buttons"
-msgstr ""
+msgstr "Cua sos butones de su menù printzipale"
 
 #empty string with id 31109
 msgctxt "#31110"
 msgid "Background path:"
-msgstr ""
+msgstr "Percursu de s'isfundu:"
 
 msgctxt "#31111"
 msgid "Hide"
-msgstr ""
+msgstr "Cua"
 
 #empty string with id 31112
 msgctxt "#31113"
 msgid "Background path Master:"
-msgstr ""
+msgstr "Percursu de s'isfundu de su profilu printzipale:"
 
 msgctxt "#31114"
 msgid "Show weather information widgets"
-msgstr ""
+msgstr "Ammustra sos trastos de informatziones de su mèteu"
 
 msgctxt "#31115"
 msgid "Main button playlists"
-msgstr ""
+msgstr "Iscalitas de su butone printzipale"
 
 msgctxt "#31116"
 msgid "Show recently added albums"
-msgstr ""
+msgstr "Ammustra sos albums annantos de reghente"
 
 msgctxt "#31117"
 msgid "Show recently added videos"
-msgstr ""
+msgstr "Ammustra sos vìdeos annantos de reghente"
 
 #. In main language strings its used as submenu
 msgctxt "#31118"
 msgid "Home page \"Add-ons\" submenu"
-msgstr ""
+msgstr "Sutamenù \"Cumplementos\" de sa pàgina printzipale"
 
 msgctxt "#31119"
 msgid "Hide background fanart"
-msgstr ""
+msgstr "Cua sa fanart de s'isfundu"
 
 #. In main language strings its used as submenu
 msgctxt "#31120"
 msgid "Home page \"Games\" submenu"
-msgstr ""
+msgstr "Sutamenù \"Giogos\" de sa pàgina printzipale"
 
 #empty string with id 31121
 #. Boolean settings value
 #: system/settings/settings.xml
 msgctxt "#31122"
 msgid "Hide EPG if RDS is present on channel window"
-msgstr ""
+msgstr "Cua s'EPG si in sa ventana de su canale b'at s'RDS"
 
 #empty string with id 31123
 msgctxt "#31124"
 msgid "Show background \"Now playing\" video"
-msgstr ""
+msgstr "Ammustra su vìdeu \"In riprodutzione como\" in s'isfundu"
 
 msgctxt "#31125"
 msgid "Show background \"Now playing\" visualisation"
-msgstr ""
+msgstr "Ammustra sa visualizatzione \"In riprodutzione como\" in s'isfundu"
 
 msgctxt "#31126"
 msgid "Show posters instead of thumbs for musicvideos"
-msgstr ""
+msgstr "Ammustra sos cartellones imbetzes de sas miniaturas pro sos vìdeos musicales"
 
 #empty strings from id 31127 to 31128"
 msgctxt "#31129"
 msgid "Hide fanart in full screen visualisation"
-msgstr ""
+msgstr "Cua sa fanart in sa visualizatzione a ischermu intreu"
 
 #empty strings from id 31130 to 31131
 msgctxt "#31132"
 msgid "Lyrics add-on"
-msgstr ""
+msgstr "Cumplementu de sos testos de sas cantzones"
 
 #empty string with id 31133
 #. In main language strings its used as submenu
 msgctxt "#31134"
 msgid "Home page \"Videos\" submenu"
-msgstr ""
+msgstr "Sutamenù \"Vìdeos\" de sa pàgina printzipale"
 
 msgctxt "#31135"
 msgid "Home page \"Music\" submenu"
-msgstr ""
+msgstr "Sutamenù \"Mùsica\" de sa pàgina printzipale"
 
 msgctxt "#31136"
 msgid "Home page \"Pictures\" submenu"
-msgstr ""
+msgstr "Sutamenù \"Immàgines\" de sa pàgina printzipale"
 
 #empty strings from id 31137 to 31141
 msgctxt "#31142"
 msgid "Settings level"
-msgstr ""
+msgstr "Livellu de sas impostatziones"
 
 #empty string with id 31143
 msgctxt "#31144"
 msgid "playlist"
-msgstr ""
+msgstr "iscalita"
 
 msgctxt "#31145"
 msgid "playlist path"
-msgstr ""
+msgstr "percursu de s'iscalita"
 
 msgctxt "#31146"
 msgid "Hide home screen buttons"
-msgstr ""
+msgstr "Cua sos butones de sa pàgina printzipale"
 
 msgctxt "#31147"
 msgid "Hide - Favourites"
-msgstr ""
+msgstr "Cua - Preferidos"
 
 msgctxt "#31148"
 msgid "Hide - Search"
-msgstr ""
+msgstr "Cua - Chirca"
 
 #empty strings from id 31149 to 31202
 msgctxt "#31203"
 msgid "Choose your song"
-msgstr ""
+msgstr "Issèbera sa cantzone"
 
 #empty string with id 31204
 msgctxt "#31205"
 msgid "Lyrics source"
-msgstr ""
+msgstr "Fonte de sos testos de sas cantzones"
 
 #empty strings from id 31206 to 31207
 msgctxt "#31208"
 msgid "Upcoming episodes"
-msgstr ""
+msgstr "Episòdios chi ant a essire"
 
 msgctxt "#31209"
 msgid "Hide Master profile main menu buttons"
-msgstr ""
+msgstr "Cua sos butones de su menù printzipale pro su profilu printzipale"
 
 #empty strings from id 31210 to 31299
 msgctxt "#31300"
 msgid "Current temperature"
-msgstr ""
+msgstr "Temperadura atuale"
 
 #empty strings from id 31301 to 31302
 msgctxt "#31303"
 msgid "Data provider"
-msgstr ""
+msgstr "Frunidore de datos"
 
 #empty strings from id 31304 to 31307
 msgctxt "#31308"
 msgid "Movie details"
-msgstr ""
+msgstr "Detàllios de su film"
 
 msgctxt "#31309"
 msgid "Memory used:"
-msgstr ""
+msgstr "Memòria impreada:"
 
 msgctxt "#31310"
 msgid "PVR"
-msgstr ""
+msgstr "PVR"
 
 #empty strings from id 31311 to 31318
 msgctxt "#31319"
 msgid "Selected profile"
-msgstr ""
+msgstr "Profilu seletzionadu"
 
 msgctxt "#31320"
 msgid "Last logged in"
-msgstr ""
+msgstr "Ùrtimu atzessu"
 
 #empty string with id 31321
 msgctxt "#31322"
 msgid "Aired"
-msgstr ""
+msgstr "Trasmìtidu"
 
 #empty strings from id 31323 to 31324
 msgctxt "#31325"
 msgid "Playlist options"
-msgstr ""
+msgstr "Optziones de s'iscalita"
 
 msgctxt "#31326"
 msgid "Created"
-msgstr ""
+msgstr "Creadu"
 
 #empty strings from id 31327 to 31328
 msgctxt "#31329"
 msgid "[B]Timer set![/B] [COLOR=grey2] - System auto shutdown in[/COLOR]"
-msgstr ""
+msgstr "[B]Temporizadore impostadu![/B] [COLOR=grey2] - Istudadura automàtica de su sistema intro de[/COLOR]"
 
 msgctxt "#31330"
 msgid "Click button to play[CR][CR]movie trailer"
-msgstr ""
+msgstr "Incarca su butone pro riproduire[CR][CR]su trailer de su film"
 
 msgctxt "#31331"
 msgid "Album details"
-msgstr ""
+msgstr "Detàllios de s'album"
 
 msgctxt "#31332"
 msgid "Signal details"
-msgstr ""
+msgstr "Detàllios de su sinnale"
 
 #empty string with id 31333
 msgctxt "#31334"
 msgid "Audio information"
-msgstr ""
+msgstr "Informatziones de s'àudio"
 
 #empty string with id 31335
 msgctxt "#31336"
 msgid "Video bitrate"
-msgstr ""
+msgstr "Velotzidade de bit de su vìdeu"
 
 msgctxt "#31337"
 msgid "Audio bitrate"
-msgstr ""
+msgstr "Velotzidade de bit de s'àudio"
 
 #empty strings from id 31338 to 31340
 msgctxt "#31341"
 msgid "Pixel format"
-msgstr ""
+msgstr "Formadu de sos pixels"
 
 msgctxt "#31342"
 msgid "Player cache"
-msgstr ""
+msgstr "Memòria temporànea de su leghidore"
 
 msgctxt "#31343"
 msgid "Screen resolution"
-msgstr ""
+msgstr "Risolutzione de s'ischermu"
 
 msgctxt "#31344"
 msgid "Screen rendering speed"
-msgstr ""
+msgstr "Velotzidade de rendering de s'ischermu"
 
 msgctxt "#31345"
 msgid "System temperature"
-msgstr ""
+msgstr "Temperadura de su sistema"
 
 #empty strings from id 31346 to 31350
 msgctxt "#31351"
 msgid "Pause"
-msgstr ""
+msgstr "Pàusa"
 
 msgctxt "#31352"
 msgid "Stop"
-msgstr ""
+msgstr "Firma"
 
 msgctxt "#31353"
 msgid "Fast forward"
-msgstr ""
+msgstr "Avantzamentu lestru"
 
 msgctxt "#31354"
 msgid "Rewind"
-msgstr ""
+msgstr "Torrada in segus"
 
 msgctxt "#31355"
 msgid "Movie menu"
-msgstr ""
+msgstr "Menù de su film"
 
 msgctxt "#31356"
 msgid "Download subtitles"
-msgstr ""
+msgstr "Iscàrriga sutatìtulos"
 
 #empty strings from id 31357 to 31359
 # Stereoscopic labels
 msgctxt "#31360"
 msgid "Watch as 2D"
-msgstr ""
+msgstr "Bide in 2D"
 
 msgctxt "#31361"
 msgid "Change mode"
-msgstr ""
+msgstr "Càmbia sa modalidade"
 
 #empty strings from id 31362 to 31391
 msgctxt "#31392"
 msgid "Arial based"
-msgstr ""
+msgstr "Basadu in Arial"
 
 #empty strings from id 31393 to 31410
 msgctxt "#31411"
 msgid "First run help..."
-msgstr ""
+msgstr "Agiudu pro su primu aviu..."
 
 msgctxt "#31412"
 msgid "This tab signifies that there is a menu off to the side of this window that contains extra options for this section. To access the menu, navigate to the left with your remote control or keyboard or place your mouse pointer over the tab. [CR][CR]Click \"OK\" to close this dialogue. It will not appear again."
-msgstr ""
+msgstr "Custa ischeda indicat chi a s'oru de custa ventana b'at unu menù cun optziones agiuntivas pro custa setzione. Pro atzèdere a su menù, bae a manca cun su telecumandu o cun su tecladu o pone su puntadore de su sòrighe subra de s'ischeda. [CR][CR]Incarca \"AB\" pro serrare custa ventana. No at a aparèssere prus."
 
 msgctxt "#31413"
 msgid "Local subtitle available"
-msgstr ""
+msgstr "Sutatìtulu locale disponìbile"
 
 #empty strings from id 31414 to 31419
 msgctxt "#31420"
 msgid "Login"
-msgstr ""
+msgstr "Atzessu"
 
 msgctxt "#31421"
 msgid "Select your Kodi user profile[CR]to login and continue"
-msgstr ""
+msgstr "Seletziona su profilu de utente tuo de Kodi[CR]pro fàghere s'atzessu e sighire"
 
 msgctxt "#31422"
 msgid "Show or hide the login screen at startup."
-msgstr ""
+msgstr "Ammustra o cua s'ischermu de atzessu a s'aviu."
 
 msgctxt "#31423"
 msgid "Select the profile that will be used at startup when the login screen is disabled."
-msgstr ""
+msgstr "Seletziona su profilu chi s'at a impreare a s'aviu cando s'ischermu de atzessu est disabilitadu."
 
 #empty strings from id 31424 to 31429
 msgctxt "#31430"
 msgid "[B]PLAYER SETTINGS[/B][CR][CR]Configure actions that can be used during playback · Configure how media content is played"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SU LEGHIDORE[/B][CR][CR]Cunfigura sas atziones chi si podent impreare durante sa riprodutzione · Cunfigura comente si riproduint sos cuntenutos multimediales"
 
 msgctxt "#31431"
 msgid "[B]LIBRARY SETTINGS[/B][CR][CR]Configure how the library/file views display media content ·  Configure how library lists/views are navigated · Configure the media database options"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SA BIBLIOTECA[/B][CR][CR]Cunfigura comente sas vistas de sa biblioteca/de sos archìvios ammustrant sos cuntenutos ·  Cunfigura comente si nàvigat in sas listas/vistas de sa biblioteca · Cunfigura sas optziones de sa base de datos multimediale"
 
 msgctxt "#31432"
 msgid "[B]PVR SETTINGS[/B][CR][CR]Configure how the channels & guide are managed  · Configure how Live TV and recordings are managed"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SU PVR[/B][CR][CR]Cunfigura comente si gestint sos canales e sa ghia  · Cunfigura comente si gestint sa TV in direta e sas registratziones"
 
 msgctxt "#31433"
 msgid "[B]ADD-ONS SETTINGS[/B][CR][CR]Configure your installed add-ons · Browse for and install add-ons from kodi.tv"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SOS CUMPLEMENTOS[/B][CR][CR]Cunfigura sos cumplementos installados · Esplora e installa cumplementos dae kodi.tv"
 
 msgctxt "#31434"
 msgid "[B]SERVICES SETTINGS[/B][CR][CR]Configure & manage media sharing services · Configure web server · Configure & manage the weather service"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SOS SERVÌTZIOS[/B][CR][CR]Cunfigura e gesti sos servìtzios de cumpartzidura de cuntenutos · Cunfigura su serbidore web · Cunfigura e gesti su servìtziu de su mèteu"
 
 msgctxt "#31435"
 msgid "[B]SYSTEM SETTINGS[/B][CR][CR]Configure display · Configure audio · Configure internet access · Configure power saving· Configure logging"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE SISTEMA[/B][CR][CR]Cunfigura s'ischermu · Cunfigura s'àudio · Cunfigura s'atzessu a internet · Cunfigura su rispàrmiu de energia· Cunfigura su registru"
 
 msgctxt "#31436"
 msgid "[B]INTERFACE SETTINGS[/B][CR][CR]Configure skin · Configure region · Configure control · Configure screensaver · Configure master lock"
-msgstr ""
+msgstr "[B]IMPOSTATZIONES DE S'INTERFACHE[/B][CR][CR]Cunfigura sa bestimenta · Cunfigura sa regione · Cunfigura su controllu · Cunfigura su sarvaischermu · Cunfigura su blocu printzipale"
 
 #empty strings from id 31437 to 31500
 msgctxt "#31501"
 msgid "Scheduled time"
-msgstr ""
+msgstr "Ora programmada"
 
 #empty string with id 31502
 msgctxt "#31503"
 msgid "Add group"
-msgstr ""
+msgstr "Annanghe unu grupu"
 
 msgctxt "#31504"
 msgid "Rename group"
-msgstr ""
+msgstr "Càmbia su nùmene de su grupu"
 
 msgctxt "#31505"
 msgid "Delete group"
-msgstr ""
+msgstr "Iscantzella su grupu"
 
 msgctxt "#31506"
 msgid "Available[CR]Groups"
-msgstr ""
+msgstr "Grupos[CR]disponìbiles"
 
 #empty strings from id 31507 to 31508
 msgctxt "#31509"
 msgid "Channel group"
-msgstr ""
+msgstr "Grupu de canales"
 
 msgctxt "#31510"
 msgid "Timer set"
-msgstr ""
+msgstr "Temporizadore impostadu"
 
 msgctxt "#31511"
 msgid "Channel options"
-msgstr ""
+msgstr "Optziones de su canale"
 
 #empty strings from id 31512 to 31900
 msgctxt "#31901"
 msgid "36-hour forecast"
-msgstr ""
+msgstr "Previsiones pro 36 oras"
 
 msgctxt "#31902"
 msgid "Hourly forecast"
-msgstr ""
+msgstr "Previsiones pro ora"
 
 msgctxt "#31903"
 msgid "Weekend forecast"
-msgstr ""
+msgstr "Previsiones pro sa fine de chida"
 
 msgctxt "#31904"
 msgid "Daily forecast"
-msgstr ""
+msgstr "Previsiones de cada die"
 
 msgctxt "#31905"
 msgid "Forecast"
-msgstr ""
+msgstr "Previsiones"
 
 #empty strings from id 31906 to 31949
 msgctxt "#31950"
 msgid "WEATHER"
-msgstr ""
+msgstr "MÈTEU"
 
 msgctxt "#31951"
 msgid "PICTURES"
-msgstr ""
+msgstr "IMMÀGINES"
 
 msgctxt "#31952"
 msgid "TV"
-msgstr ""
+msgstr "TV"
 
 msgctxt "#31953"
 msgid "VIDEOS"
-msgstr ""
+msgstr "VÌDEOS"
 
 msgctxt "#31954"
 msgid "MOVIES"
-msgstr ""
+msgstr "FILMS"
 
 msgctxt "#31955"
 msgid "TV SHOWS"
-msgstr ""
+msgstr "SÈRIES TV"
 
 msgctxt "#31956"
 msgid "MUSIC"
-msgstr ""
+msgstr "MÙSICA"
 
 msgctxt "#31957"
 msgid "ADD-ONS"
-msgstr ""
+msgstr "CUMPLEMENTOS"
 
 msgctxt "#31958"
 msgid "PLAY DISC"
-msgstr ""
+msgstr "RIPRODUI SU DISCU"
 
 msgctxt "#31959"
 msgid "SYSTEM"
-msgstr ""
+msgstr "SISTEMA"
 
 msgctxt "#31960"
 msgid "RADIO"
-msgstr ""
+msgstr "RÀDIU"
 
 msgctxt "#31961"
 msgid "Timeshift"
-msgstr ""
+msgstr "In diferida"
 
 #. Choose profile identifier
 #: /720p/SkinSettings.xml
 msgctxt "#31962"
 msgid "Choose kind of profile identification"
-msgstr ""
+msgstr "Issèbera su tipu de identificatzione de su profilu"
 
 #empty string with id 31963
 #. Label for the kind of profile identification
 #: /720p/SkinSettings.xml
 msgctxt "#31964"
 msgid "Profile avatar"
-msgstr ""
+msgstr "Immàgine de su profilu"
